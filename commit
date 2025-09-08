@@ -13,3 +13,7 @@ Untracked files:
 	yahya.py
 
 no changes added to commit (use "git add" and/or "git commit -a")
+[main 65602f0] yahya py commit
+ 4 files changed, 22 insertions(+), 1 deletion(-)
+ create mode 100644 commit
+ create mode 100644 yahya.py
