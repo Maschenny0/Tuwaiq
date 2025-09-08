@@ -1,0 +1,5 @@
+Create a Python file steps:  
+"echo from llms import gpt > yahya.py"  
+"git add yahya.py"  
+"git commit -m "Add new file yahya.py""  
+"git push"  
